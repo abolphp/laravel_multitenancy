@@ -1,0 +1,16 @@
+{
+    "name" : "multi/identity" ,
+    "extra" : {
+        "laravel" : {
+            "providers" : [
+                "Modules\\Identity\\app\\Providers\\IdentityServiceProvider"
+            ]
+        }
+    },
+
+    "autoload" : {
+        "psr-4" : {
+            "Modules\\Identity\\"  : ""
+        }
+    }
+}
